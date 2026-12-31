@@ -2,6 +2,9 @@
 
 Discordの通話にいるみんなが、キャラクターになってデスクトップに並ぶアプリです。無料で使えます。
 
+> **1/1 お知らせ**：Windowsのウイルス対策（Defender）が、`tamariba.exe` をウイルスと判定して消すことがあります。配布物に改ざんや混入は見つかっておらず、誤検知としてMicrosoftに確認を依頼しています。<br>
+> 消えた場合は、フォルダを消さずに、新しい版のzipの中身を元の `tamariba` フォルダに上書きしてください。設定と絵は残ります。また消えるときは、復元や除外はせず、続報をお待ちください。
+
 ![通話のメンバーがこたつに集まり、話すと口と体が動く様子](images/top.gif)
 
 <a href="https://github.com/kazu2238/tamariba-releases/releases/latest/download/tamariba-win64.zip"><img src="images/download.png" width="320" alt="Windows版をダウンロード"></a>
