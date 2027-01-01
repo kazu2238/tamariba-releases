@@ -36,73 +36,23 @@ Windows用（64ビット）・約57MB・インストール不要　｜　[更新
 
 ## 便利な使い方
 
-固定と解除は、右下の歯車の上にある鍵で切り替えます。▶ を押すと、動く見本が開きます。
-
-### 動かす
-
 <details>
-<summary><b>全体を動かす</b>：歯車をドラッグ（固定したままでもOK）</summary>
+<summary><b>動く見本を見る（6つ）</b></summary>
 <br>
 
-固定していないときは、枠の中の何もない所をつかんでも動かせます。
+| | |
+|---|---|
+| ![全体を動かす：歯車をドラッグ（固定中もOK）](images/tip-move.gif) | ![1人ずつ動かす：固定を外して、キャラをドラッグ](images/tip-seat.gif) |
+| ![全体の大きさを変える：固定を外して、枠の端をドラッグ](images/tip-size.gif) | ![1人だけ大きさを変える：固定を外して、キャラを右クリック](images/tip-one.gif) |
+| ![元の並びに戻す：歯車 →「家具」→「全員を列に戻す」](images/tip-back.gif) | ![キャラの後ろを見る：固定して、マウスを近づける](images/tip-clear.gif) |
 
-<img src="images/tip-move.gif" width="720" alt="全体を動かす様子">
+固定と解除は、歯車の上の鍵で切り替えます。
 
 </details>
 
 <details>
-<summary><b>1人ずつ動かす</b>：固定を外して、キャラをドラッグ</summary>
+<summary><b>ほかの小ワザ（5つ）</b></summary>
 <br>
-
-少し動かすと座る位置が変わり、大きく動かすと好きな場所に置けます。
-
-<img src="images/tip-seat.gif" width="720" alt="1人ずつ動かす様子">
-
-</details>
-
-<details>
-<summary><b>元の並びに戻す</b>：歯車 →「家具」→「全員を列に戻す」</summary>
-<br>
-
-<img src="images/tip-back.gif" width="720" alt="元の並びに戻す様子">
-
-</details>
-
-### 大きさを変える
-
-<details>
-<summary><b>全体の大きさ</b>：固定を外して、枠の端をドラッグ</summary>
-<br>
-
-枠は、マウスを乗せると薄く出ます。
-
-<img src="images/tip-size.gif" width="720" alt="全体の大きさ様子">
-
-</details>
-
-<details>
-<summary><b>1人だけの大きさ</b>：固定を外して、キャラを右クリック</summary>
-<br>
-
-友だちの大きさは、自分の画面だけで変わります。
-
-<img src="images/tip-one.gif" width="720" alt="1人だけの大きさ様子">
-
-</details>
-
-### 見え方を変える
-
-<details>
-<summary><b>キャラの後ろを見る</b>：固定して、マウスを近づける</summary>
-<br>
-
-歯車 →「設定」→「表示」で、オフにしたり、いつもの透け具合を変えたりできます。
-
-<img src="images/tip-clear.gif" width="720" alt="キャラの後ろを見る様子">
-
-</details>
-
-### そのほか
 
 | したいこと | やり方 |
 |---|---|
@@ -111,6 +61,8 @@ Windows用（64ビット）・約57MB・インストール不要　｜　[更新
 | 「喜び」「悲しみ」の絵を出す<br>（自作アバターに絵を入れた人） | 固定を外して、自分のキャラを右クリック |
 | 見失ったキャラを画面の右下に戻す | タスクバー右側のアイコン →「表示位置リセット」 |
 | 絵と設定を別のPCに移す | 歯車 →「設定」→「アプリ」→「バックアップ」 |
+
+</details>
 
 ## スマホで見る
 
