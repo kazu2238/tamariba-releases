@@ -36,8 +36,9 @@ Windows用（64ビット）・約57MB・インストール不要　｜　[更新
 
 ## 便利な使い方
 
+<table><tr><td width="2000">
 <details>
-<summary><h3>動く見本を見る（6つ）</h3></summary>
+<summary>🎬 <b>動く見本を見る（6つ）</b>　← 押すと開きます</summary>
 <br>
 
 | | |
@@ -49,9 +50,9 @@ Windows用（64ビット）・約57MB・インストール不要　｜　[更新
 固定と解除は、歯車の上の鍵で切り替えます。
 
 </details>
-
+</td></tr><tr><td>
 <details>
-<summary><h3>ほかの小ワザ（5つ）</h3></summary>
+<summary>💡 <b>ほかの小ワザ（5つ）</b>　← 押すと開きます</summary>
 <br>
 
 | したいこと | やり方 |
@@ -63,6 +64,7 @@ Windows用（64ビット）・約57MB・インストール不要　｜　[更新
 | 絵と設定を別のPCに移す | 歯車 →「設定」→「アプリ」→「バックアップ」 |
 
 </details>
+</td></tr></table>
 
 ## スマホで見る
 
