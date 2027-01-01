@@ -37,7 +37,7 @@ Windows用（64ビット）・約57MB・インストール不要　｜　[更新
 ## 便利な使い方
 
 <details>
-<summary><b>動く見本を見る（6つ）</b></summary>
+<summary><h3>動く見本を見る（6つ）</h3></summary>
 <br>
 
 | | |
@@ -51,7 +51,7 @@ Windows用（64ビット）・約57MB・インストール不要　｜　[更新
 </details>
 
 <details>
-<summary><b>ほかの小ワザ（5つ）</b></summary>
+<summary><h3>ほかの小ワザ（5つ）</h3></summary>
 <br>
 
 | したいこと | やり方 |
